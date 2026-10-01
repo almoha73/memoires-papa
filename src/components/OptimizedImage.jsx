@@ -5,7 +5,7 @@ import { useState } from 'react';
  * - Native lazy loading
  * - Async decoding for better main thread performance
  * - Smooth fade-in effect once loaded
- * - Default styling for the app's lightbox
+ * - Optional scrapbook photo frame
  */
 export default function OptimizedImage({
     src,
@@ -14,15 +14,18 @@ export default function OptimizedImage({
     imageClassName = 'w-full h-auto object-cover',
     style = {},
     isLightbox = true,
+    framed = true,
+    taped = false,
     ...props
 }) {
     const [isLoaded, setIsLoaded] = useState(false);
 
     const baseClasses = `transition-opacity duration-500 ${isLoaded ? 'opacity-100' : 'opacity-0'}`;
     const lightboxClasses = isLightbox ? 'lightbox-trigger cursor-pointer hover:scale-105 transition-transform' : '';
+    const frameClasses = framed ? `photo-frame ${taped ? 'photo-frame--taped' : ''}` : 'overflow-hidden rounded-md';
 
     return (
-        <div className={`overflow-hidden rounded-md bg-transparent ${className}`} style={style}>
+        <div className={`${frameClasses} ${className}`} style={style}>
             <img
                 src={src}
                 alt={alt}

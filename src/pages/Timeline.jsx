@@ -91,11 +91,14 @@ export default function Timeline() {
     <>
       <div className="page-timeline">
         <div className="container mx-auto max-w-7xl px-4 py-12">
-          <div className="text-center mb-12">
-            <h2 className="text-5xl font-serif-handwritten text-color-1 mb-4">
+          <div className="text-center mb-14">
+            <p className="font-typewriter text-xs tracking-[0.35em] uppercase text-color-2/70 mb-3">
+              Chronologie
+            </p>
+            <h2 className="text-5xl md:text-6xl font-serif-handwritten text-color-1 mb-4">
               {data.title}
             </h2>
-            <p className="text-2xl text-color-2 font-light">
+            <p className="text-3xl text-color-3 font-handwritten">
               {data.subtitle}
             </p>
           </div>
@@ -108,19 +111,25 @@ export default function Timeline() {
               return (
                 <div key={index} id={`timeline-event-${index}`} className={`timeline-card ${alignment}`}>
                   <div className="content">
-                    <div className="text-base text-color-3 font-semibold mb-2">{event.date}</div>
-                    <h3 className="text-xl font-bold text-color-1 mb-2">{event.title}</h3>
+                    <span className="stamp text-xs mb-3">{event.date}</span>
+                    <h3 className="text-2xl font-serif-handwritten text-color-1 mb-2">{event.title}</h3>
                     {location && (
-                      <p className="text-base text-color-2 mb-2">📍 {location}</p>
+                      <p className="text-base text-color-2 mb-2 flex items-center gap-1.5">
+                        <svg className="w-4 h-4 text-color-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 21s7-5.686 7-11a7 7 0 10-14 0c0 5.314 7 11 7 11z" />
+                          <circle cx="12" cy="10" r="2.5" />
+                        </svg>
+                        {location}
+                      </p>
                     )}
                     {event.quote && (
-                      <p className="text-base text-color-2 italic mb-4">&quot;{event.quote}&quot;</p>
+                      <p className="text-xl font-handwritten text-color-2/90 leading-snug mb-4">&quot;{event.quote}&quot;</p>
                     )}
                     <button
                       onClick={() => setSelectedEvent({ event, index })}
-                      className="text-base text-color-3 hover:text-color-1 font-semibold"
+                      className="font-handwritten text-xl text-color-3 hover:text-color-1 border-b border-dashed border-color-3/60"
                     >
-                      Lire la suite
+                      Lire la suite →
                     </button>
                   </div>
                 </div>

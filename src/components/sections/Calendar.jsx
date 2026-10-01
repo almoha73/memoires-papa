@@ -10,8 +10,8 @@ export default function Calendar({ section }) {
     return (
         <div className="mt-8 space-y-6">
             <div className="flex justify-center">
-                <div className="bg-color-5/20 p-4 rounded-lg border border-color-5 w-full max-w-sm">
-                    <h4 className="text-center font-bold mb-2 text-color-1">{section.month}</h4>
+                <div className="paper-card p-5 rounded-sm w-full max-w-sm rotate-[-0.8deg]">
+                    <h4 className="text-center font-serif-handwritten text-2xl mb-2 text-color-1">{section.month}</h4>
                     <table className="w-full text-center text-base">
                         <thead>
                             <tr className="text-color-2">

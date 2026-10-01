@@ -5,15 +5,16 @@ export default function CenteredPortrait({ section }) {
     const aspectRatio = img.aspectRatio || '1/1';
 
     return (
-        <div className="text-center p-2 rounded-lg w-full max-w-xs mx-auto lg:w-1/3">
+        <div className="text-center w-full max-w-xs mx-auto lg:w-1/3 rotate-[-1.5deg]">
             <OptimizedImage
                 src={img.src}
                 alt={img.alt}
+                taped
                 imageClassName="w-full h-full object-cover"
                 style={{ aspectRatio, objectFit: 'cover' }}
             />
             {img.caption && (
-                <p className="text-xs text-color-2/80 mt-1">{img.caption}</p>
+                <p className="text-lg font-handwritten text-color-2/90 mt-3">{img.caption}</p>
             )}
         </div>
     );

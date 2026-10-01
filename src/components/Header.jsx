@@ -6,17 +6,22 @@ export default function Header() {
 
   const navLinkClasses = ({ isActive }) =>
     isActive
-      ? "text-color-1 font-bold underline decoration-2 underline-offset-4"
-      : "text-color-2 hover:text-color-1 transition-colors";
+      ? "text-color-1 font-handwritten text-2xl border-b-2 border-color-3 pb-0.5"
+      : "text-color-2 font-handwritten text-2xl hover:text-color-3 transition-colors";
 
   return (
-    <header className="bg-white/80 backdrop-blur-md shadow-md sticky top-0 z-50">
+    <header className="sticky top-0 z-50 bg-paper-light/90 backdrop-blur-md shadow-[0_10px_24px_-18px_rgba(74,55,40,0.7)] border-b border-color-5/70">
       <div className="container mx-auto max-w-7xl px-4">
-        <div className="flex justify-between items-center h-16">
-          <h1 className="text-xl font-bold text-color-1">L&apos;histoire d&apos;une vie</h1>
-          
+        <div className="flex justify-between items-center h-20">
+          <NavLink to="/" className="flex items-baseline gap-2">
+            <span className="font-serif-handwritten text-3xl text-color-1">L&apos;histoire d&apos;une vie</span>
+            <span className="hidden sm:inline font-typewriter text-[10px] tracking-widest text-color-2/70 uppercase">
+              mémoires
+            </span>
+          </NavLink>
+
           {/* Mobile Menu Button */}
-          <button 
+          <button
             className="md:hidden p-2 text-color-1 focus:outline-none"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle menu"
@@ -32,7 +37,7 @@ export default function Header() {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:block">
-            <ul className="flex space-x-8">
+            <ul className="flex items-center space-x-8">
               <li><NavLink to="/" className={navLinkClasses}>Accueil</NavLink></li>
               <li><NavLink to="/timeline" className={navLinkClasses}>Chronologie</NavLink></li>
               <li><NavLink to="/memoire" className={navLinkClasses}>Mémoires</NavLink></li>
@@ -43,21 +48,21 @@ export default function Header() {
 
       {/* Mobile Navigation */}
       {isOpen && (
-        <nav className="md:hidden bg-white/95 backdrop-blur shadow-inner absolute top-16 left-0 w-full z-40 border-t border-color-5">
-          <ul className="flex flex-col space-y-4 px-4 py-6">
+        <nav className="md:hidden bg-paper-light/95 backdrop-blur border-t border-color-5/70 absolute top-20 left-0 w-full z-40">
+          <ul className="flex flex-col space-y-4 px-6 py-6">
             <li>
               <NavLink to="/" onClick={() => setIsOpen(false)} className={navLinkClasses}>
-                <span className="block w-full text-lg">Accueil</span>
+                <span className="block w-full text-3xl">Accueil</span>
               </NavLink>
             </li>
             <li>
               <NavLink to="/timeline" onClick={() => setIsOpen(false)} className={navLinkClasses}>
-                <span className="block w-full text-lg">Chronologie</span>
+                <span className="block w-full text-3xl">Chronologie</span>
               </NavLink>
             </li>
             <li>
               <NavLink to="/memoire" onClick={() => setIsOpen(false)} className={navLinkClasses}>
-                <span className="block w-full text-lg">Mémoires</span>
+                <span className="block w-full text-3xl">Mémoires</span>
               </NavLink>
             </li>
           </ul>

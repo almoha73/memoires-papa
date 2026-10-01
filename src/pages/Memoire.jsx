@@ -86,8 +86,8 @@ export default function Memoire() {
       rootMargin: '-20% 0px -79% 0px' // Trigger near top
     });
 
-    data.events.forEach((_, index) => {
-      const element = document.getElementById(`event-${index}`);
+    data.events.forEach((event, index) => {
+      const element = document.getElementById(event.id || `event-${index}`);
       if (element) observer.observe(element);
     });
 
@@ -106,10 +106,13 @@ export default function Memoire() {
     <>
       <div className="container mx-auto max-w-7xl px-4 py-12">
         <div className="text-center mb-12">
-          <h2 className="text-5xl font-serif-handwritten text-color-1 mb-4">
+          <p className="font-typewriter text-xs tracking-[0.35em] uppercase text-color-2/70 mb-3">
+            Mémoires
+          </p>
+          <h2 className="text-5xl md:text-6xl font-serif-handwritten text-color-1 mb-4">
             {data.title}
           </h2>
-          <p className="text-2xl text-color-2 font-light">
+          <p className="text-3xl text-color-3 font-handwritten">
             {data.subtitle}
           </p>
         </div>
@@ -123,13 +126,13 @@ export default function Memoire() {
                 setActiveClasseur(classeur.id);
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className={`px-6 py-4 rounded-xl shadow-sm border transition-all duration-300 flex flex-col items-center min-w-[200px] ${activeClasseur === classeur.id
-                ? 'bg-color-1 text-white border-color-1 scale-105'
-                : 'bg-white text-color-2 border-color-5 hover:border-color-1/50 hover:bg-color-5/10'
+              className={`px-6 py-4 rounded-sm border transition-all duration-300 flex flex-col items-center min-w-[200px] ${activeClasseur === classeur.id
+                ? 'bg-color-1 text-paper-light border-color-1 scale-105 shadow-paper'
+                : 'paper-card text-color-2 hover:border-color-3/60 hover:-translate-y-0.5'
                 }`}
             >
-              <span className="font-bold text-lg">{classeur.title}</span>
-              <span className={`text-base mt-1 ${activeClasseur === classeur.id ? 'text-white/80' : 'text-color-3'}`}>
+              <span className={`font-serif-handwritten text-2xl ${activeClasseur === classeur.id ? 'text-paper-light' : 'text-color-1'}`}>{classeur.title}</span>
+              <span className={`font-handwritten text-lg mt-1 ${activeClasseur === classeur.id ? 'text-paper-light/80' : 'text-color-3'}`}>
                 {classeur.subtitle}
               </span>
             </button>
@@ -140,18 +143,18 @@ export default function Memoire() {
           <div className="flex flex-col lg:flex-row gap-8 transition-opacity duration-500">
             {/* Table of Contents - Sidebar */}
             <aside className="hidden lg:block w-1/4">
-              <div className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto bg-white/70 backdrop-blur rounded-lg p-6 shadow-sm border border-color-5">
-                <h3 className="font-bold text-lg text-color-1 mb-4 border-b border-color-5 pb-2 sticky top-0 bg-white/90 pb-2 z-10 -mt-2 pt-2">Sommaire</h3>
+              <div className="sticky top-28 max-h-[calc(100vh-8rem)] overflow-y-auto paper-card rounded-sm p-6">
+                <h3 className="font-serif-handwritten text-2xl text-color-1 mb-4 border-b border-dashed border-color-3/40 pb-2 sticky top-0 bg-paper-light/95 pb-2 z-10 -mt-2 pt-2">Sommaire</h3>
                 <nav>
                   <ul className="space-y-3">
                     {data.events.map((event, index) => {
-                      const id = `event-${index}`;
+                      const id = event.id || `event-${index}`;
                       const isActive = activeSection === id;
                       return (
                         <li key={index}>
                           <a
                             href={`#${id}`}
-                            className={`block text-base transition-colors ${isActive ? 'text-color-1 font-bold' : 'text-color-2 hover:text-color-1'}`}
+                            className={`block text-base transition-colors ${isActive ? 'text-color-3 font-handwritten text-2xl' : 'text-color-2 hover:text-color-3'}`}
                             onClick={(e) => {
                               e.preventDefault();
                               const target = document.getElementById(id);
@@ -189,13 +192,13 @@ export default function Memoire() {
             </div>
           </div>
         ) : (
-          <div className="bg-white rounded-lg p-12 text-center border border-color-5 shadow-sm max-w-2xl mx-auto">
+          <div className="paper-card paper-card--torn rounded-sm p-12 text-center max-w-2xl mx-auto">
             <svg className="w-16 h-16 mx-auto text-color-3 mb-4 opacity-50" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
             </svg>
-            <h3 className="text-2xl font-bold text-color-1 mb-2">Transcription en cours...</h3>
-            <p className="text-color-2">
-              Le contenu de ce classeur n'a pas encore été retranscrit.
+            <h3 className="text-3xl font-serif-handwritten text-color-1 mb-2">Transcription en cours...</h3>
+            <p className="text-color-2 font-handwritten text-xl">
+              Le contenu de ce classeur n&apos;a pas encore été retranscrit.
               Revenez plus tard pour lire la suite de ces mémoires !
             </p>
           </div>

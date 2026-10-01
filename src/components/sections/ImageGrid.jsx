@@ -9,10 +9,27 @@ export default function ImageGrid({ section }) {
         640: 1
     };
 
+    if (section.centered) {
+        return (
+            <div className={`mt-6 mx-auto space-y-6 ${section.className || 'max-w-sm'}`}>
+                {section.images.map((img, idx) => (
+                    <figure key={idx}>
+                        <OptimizedImage src={img.src} alt={img.alt} />
+                        {img.caption && (
+                            <figcaption className="text-lg text-center font-handwritten text-color-2/90 mt-2 px-2">
+                                {img.caption}
+                            </figcaption>
+                        )}
+                    </figure>
+                ))}
+            </div>
+        );
+    }
+
     return (
         <Masonry
             breakpointCols={breakpointColumns}
-            className="masonry-grid mt-6"
+            className={`masonry-grid scatter mt-6 ${section.className || ''}`}
             columnClassName="masonry-grid_column"
         >
             {section.images.map((img, idx) => (
@@ -22,7 +39,7 @@ export default function ImageGrid({ section }) {
                         alt={img.alt}
                     />
                     {img.caption && (
-                        <p className="text-xs text-center text-color-2/80 mt-1">{img.caption}</p>
+                        <p className="text-lg text-center font-handwritten text-color-2/90 mt-2 px-2">{img.caption}</p>
                     )}
                 </div>
             ))}

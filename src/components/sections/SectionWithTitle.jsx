@@ -1,7 +1,7 @@
 export default function SectionWithTitle({ section }) {
     return (
         <div className="mb-6">
-            <h4 className="text-lg font-semibold text-color-1 mb-2">{section.title}</h4>
+            <h4 className="text-2xl font-serif-handwritten text-color-1 mb-3">{section.title}</h4>
 
             {section.content && section.content.map((p, idx) => (
                 <p key={idx} className="leading-relaxed mb-2" dangerouslySetInnerHTML={{ __html: p }} />

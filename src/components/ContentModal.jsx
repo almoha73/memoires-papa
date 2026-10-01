@@ -30,7 +30,7 @@ export default function ContentModal({ isOpen, onClose, children }) {
       }}
     >
       <div
-        className="relative bg-white rounded-lg shadow-xl max-w-3xl w-full max-h-[90vh] overflow-y-auto p-6 lg:p-8"
+        className="relative paper-card rounded-sm shadow-xl max-w-3xl w-full max-h-[90vh] overflow-y-auto p-6 lg:p-8"
         onClick={(e) => {
           // Ne pas stopper la propagation si c'est une image lightbox
           if (!e.target.classList.contains('lightbox-trigger')) {
