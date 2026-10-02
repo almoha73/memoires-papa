@@ -1234,6 +1234,22 @@
           ]
         },
         {
+          "type": "image-grid",
+          "columns": 2,
+          "images": [
+            {
+              "src": "images/institut-arsonval-photo-classe.jpg",
+              "alt": "Photo de classe de l'Institut d'Arsonval",
+              "caption": "Photo de classe de l'Institut d'Arsonval. Au centre, le directeur en costume sombre. Au dos de la photo est écrit « Souvenir d'Arsonval »."
+            },
+            {
+              "src": "images/institut-arsonval-dedicaces.jpg",
+              "alt": "Page de dédicaces et de signatures des élèves de l'Institut d'Arsonval",
+              "caption": "Page de dédicaces et de signatures des élèves."
+            }
+          ]
+        },
+        {
           "type": "paragraphs",
           "content": [
             "À l'automne 1953, Philippe est admis à l'Institut d'Arsonval, centre d'apprentissage et de formation professionnelle supérieure de l'Académie de Paris, installé au 8, rue Rollin, dans le 5e arrondissement. Il y suivra trois années — préparation médicale, puis Bio 1 et Bio 2 — et y rencontrera Jacqueline. Le certificat de scolarité ci-dessous, signé de la main du directeur en septembre 1954, atteste de sa scolarité dans la section biochimie.",
@@ -1324,6 +1340,22 @@
               "src": "images/mariage-jacques-andree-souvenir2.jpg",
               "alt": "Souvenir du mariage de Jacques et Andrée 2",
               "caption": "Souvenir du mariage."
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "columns": 2,
+          "images": [
+            {
+              "src": "images/mariage-jacques-andree-menu-dejeuner.jpg",
+              "alt": "Menu du déjeuner de mariage de Jacques et Andrée",
+              "caption": "Menu du déjeuner, daté du 6 octobre 1955, avec un mot manuscrit de la mariée : « Merci pour mon bonheur... à un petit nouveau... Ô mon cher papa, merci. »"
+            },
+            {
+              "src": "images/mariage-jacques-andree-menu-diner.jpg",
+              "alt": "Menu du dîner de mariage de Jacques et Andrée",
+              "caption": "Menu du dîner, au nom de « Monsieur Marcel Beaumatin »."
             }
           ]
         },
