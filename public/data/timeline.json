@@ -1618,6 +1618,90 @@
       ]
     },
     {
+      "date": "AVRIL 1958 - JUIN 1959",
+      "title": "Le C.N.R.S. et le C.E.C.M.",
+      "quote": "J'ai donc commencé à travailler au C.N.R.S. par une semaine de congés ! Cela me changeait radicalement de chez Dubois.",
+      "sections": [
+        {
+          "type": "paragraphs",
+          "content": [
+            "Je me présente donc chez mon nouvel employeur le 8 avril 1958. Le 6, c'était le dimanche de Pâques, le lundi étant férié, on se trouvait donc être le mardi. J'ai donc commencé à travailler au C.N.R.S. par une semaine de congés ! Cela me changeait radicalement de chez Dubois.",
+            "La sidération de mes parents, revenant, eux, de leur travail, en me demandant comment s'était passée ma première journée.",
+            "J'étais donc recruté par le <strong>CNRS</strong> (<em>Centre National de Recherches Scientifiques</em>), employé au <strong>C.E.C.M.</strong> (<em>Centre d'Études de Chimie Métallurgique</em>), payé par le <strong>C.E.P.A.</strong> (<em>Centre d'Études des Projectiles Autopropulsés</em>) — et pour finir… j'avais été auditionné par un fonctionnaire travaillant sous l'autorité de <strong>Paul Chovin</strong>, Sous-Directeur du Laboratoire Municipal de la Préfecture de Police."
+          ],
+          "author": "— Souvenirs manuscrits de Philippe Beaumatin"
+        },
+        {
+          "type": "subsection-title",
+          "title": "Bulletins de paye et vœux avant le service militaire"
+        },
+        {
+          "type": "image-grid",
+          "columns": 2,
+          "images": [
+            {
+              "src": "images/cnrs-bulletin-1958-11.webp",
+              "alt": "Bulletin de paye de Philippe Beaumatin au C.E.P.A., novembre 1958",
+              "caption": "Bulletin de paye de novembre 1958 (Technicien calculateur, 49 529 F net à payer, Dép. Scientifique du C.E.P.A. — Henri Moureu)."
+            },
+            {
+              "src": "images/cnrs-bulletin-1959-06.webp",
+              "alt": "Bulletin de paye Prime de Participation à la Recherche Scientifique, 30 juin 1959",
+              "caption": "Bulletin du 30 juin 1959 (1er semestre 1959) : Prime de Participation à la Recherche Scientifique (7 000 F brut, 6 580 F net)."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "content": "« Un \"coucou\" avant de partir à l'armée pour ne pas être oublié pendant les 28 mois qui allaient suivre. » — Note de Philippe au-dessus de la carte de vœux de Paul Chovin (janvier 1959)."
+        },
+        {
+          "type": "image-grid",
+          "columns": 2,
+          "images": [
+            {
+              "src": "images/cnrs-carte-paul-chovin-1959.webp",
+              "alt": "Carte de visite et vœux manuscrits de Paul Chovin pour 1959",
+              "caption": "Carte de visite de Paul Chovin (Docteur ès Sciences Physiques, Sous-Directeur du Laboratoire Municipal de la Préfecture de Police) : « vous remercie de vos bons vœux et vous adresse les siens, bien sincères, pour l’année nouvelle. »"
+            },
+            {
+              "src": "images/cnrs-enveloppe-1959.webp",
+              "alt": "Enveloppe adressée à Philippe Beaumatin à Chevilly-Larue, 15 janvier 1959",
+              "caption": "Enveloppe timbrée à 20 F et oblitérée Paris XV le 15 janvier 1959, adressée au 35 rue Sainte-Colombe à Chevilly-Larue."
+            }
+          ]
+        },
+        {
+          "type": "subsection-title",
+          "title": "Au C.E.C.M. de Thiais : terres rares, plasma et fusées"
+        },
+        {
+          "type": "paragraphs",
+          "content": [
+            "Au C.E.C.M., situé à Thiais, au lieu-dit Moulin-Vert, j'ai eu l'occasion d'approcher des scientifiques de très haut niveau. <strong>Robert Collongues</strong>, mon chef de labo, était un homme d'une très grande humanité.",
+            "Je travaillais sous les ordres d'une jeune femme, <strong>Monique Perez y Jorbas</strong>, très sympa, qui, je crois maintenant, faisait une thèse (dans le domaine de la physique moléculaire). Je faisais de la « paillasse », c'est-à-dire que je préparais des coprécipitations de métaux avec des oxydes de terres rares.",
+            "Ces coprécipités étaient ensuite soumis à des hautes températures, soit au chalumeau à plasma, soit à l'effet d'un arc électrique puissant, concentré par un immense miroir concave. J'étais très admiratif de tout cela. Ces études consistaient à trouver un revêtement pour les fusées lancées dans l'espace afin qu'elles résistent aux élévations de température en traversant l'atmosphère.",
+            "Il y avait dans « mon labo » un jeune scientifique dont j'ai, hélas, oublié le prénom, mais dont le patronyme était <strong>Leprince-Ringuet</strong>. Son père était un éminent scientifique, professeur, académicien de renommée internationale. Mon collègue avait un violon d'Ingres : le théâtre. Je raconte tout cela parce que, actuellement, il y a un comédien, acteur et réalisateur dont le prénom est Grégoire. Et selon l'adage populaire : « Les chiens ne font pas des chats. »",
+            "Des souvenirs magnifiques. Je me sentais si petit auprès de ces jeunes scientifiques. Je me souviens aussi de <strong>Jeanine Théry</strong>."
+          ],
+          "author": "— Souvenirs manuscrits de Philippe Beaumatin"
+        },
+        {
+          "type": "image-grid",
+          "columns": 1,
+          "centered": true,
+          "className": "max-w-xl",
+          "images": [
+            {
+              "src": "images/cnrs-equipe-cecm.webp",
+              "alt": "L'équipe du laboratoire au C.E.C.M. : Robert Collongues, Jeanine Théry et Monique Perez y Jorbas",
+              "caption": "« Collongues, tel que je l'ai connu. » — De gauche à droite : Robert Collongues (2e), Jeanine Théry (4e) et Monique Perez y Jorbas (5e)."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "1961 - 1965",
       "title": "Le Conservatoire National des Arts et Métiers (CNAM)",
       "sections": [
