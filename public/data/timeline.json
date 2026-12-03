@@ -1515,8 +1515,13 @@
         },
         {
           "type": "image-grid",
-          "columns": 2,
+          "columns": 3,
           "images": [
+            {
+              "src": "images/dubois-coupellation-four.webp",
+              "alt": "Four de coupellation à 1 100 °C avec coupelles chauffées au rouge",
+              "caption": "Four de coupellation (~1 100 °C) : manipulation des coupelles à la pince."
+            },
             {
               "src": "images/dubois-essai-lingot-or.webp",
               "alt": "Bulletin d'essai des Laboratoires Paul Dubois & Fils (4 août 1952) et lingot d'or 999,9‰",
@@ -1531,10 +1536,83 @@
         },
         {
           "type": "explanation-box",
-          "title": "La coupellation et le « phénomène de l'éclair »",
+          "title": "Comment fonctionne la coupellation (l'essai au feu) ?",
           "content": [
-            "La <strong>coupellation</strong> est la méthode d'analyse de référence utilisée par les essayeurs de la Banque de France pour déterminer le titre exact d'un lingot d'or ou d'argent : l'échantillon (les copeaux prélevés sur le lingot) est fondu avec du plomb dans un petit creuset poreux appelé <em>coupelle</em>, à environ 1 000 °C.<br><br>",
-            "Les métaux non précieux s'oxydent et sont absorbés par la coupelle. Au tout dernier instant, lorsque la fine pellicule d'oxyde de plomb disparaît d'un coup, le globule d'or ou d'argent pur restant émet un brusque éclat lumineux très vif : c'est le célèbre <strong>« phénomène de l'éclair »</strong> (ou <em>fulguration</em>), qui signale que l'affinage est achevé."
+            "La <strong>coupellation</strong> est la méthode de référence (norme internationale ISO 11426, précise à 0,02 % près) utilisée par les essayeurs de la Banque de France pour mesurer la pureté exacte d'un lingot d'or :<br><br>",
+            "<strong>1. Le prélèvement et l'inquartation :</strong> on prélève environ 200 mg de copeaux sur le lingot, pesés au dix-millième de gramme près, puis on les enveloppe dans une feuille de plomb pur (environ 5 g, sans argent) avec un peu d'argent supplémentaire.<br><br>",
+            "<strong>2. La fusion dans la coupelle :</strong> le tout est placé dans un petit creuset poreux en cendre d'os ou en magnésie (la <em>coupelle</em>) chauffé à 1 100–1 150 °C. Contrairement à l'or et à l'argent, le plomb et les métaux communs (comme le cuivre) s'oxydent et sont entièrement absorbés par les pores de la coupelle.<br><br>",
+            "<strong>3. L'irisation et « l'éclair » :</strong> juste avant la fin, la surface s'irise, puis la dernière pellicule d'oxyde de plomb se fend d'un coup, découvrant la perle de métal précieux pur dans un brusque éclat lumineux : c'est le célèbre <strong>« phénomène de l'éclair »</strong>.<br><br>",
+            "<strong>4. La séparation finale :</strong> la perle d'or et d'argent est ensuite laminée et plongée dans de l'acide nitrique qui dissout l'argent. En pesant l'or pur restant, une simple règle de trois donne le titre exact du lingot."
+          ]
+        },
+        {
+          "type": "subsection-title",
+          "title": "Grève des transports (1956 - 1957)"
+        },
+        {
+          "type": "paragraphs",
+          "content": [
+            "L'armée était requise pour pallier les difficultés des salariés pour se rendre au travail. Mais ce matin-là, j'avais décidé d'aller au labo à pied : j'aimais tellement mon travail ! et c'était mon premier emploi.",
+            "Parcours : Chevilly-Larue (impasse Sainte-Colombe) – rue de Montmorency à Paris = 12 km. Le soir, je suis revenu en camion militaire. Ces camions étaient conduits par des militaires de carrière et peut-être des appelés. Nous étions assis sur des bancs à l'arrière, relativement serrés. Les femmes avaient (par bonheur ?) beaucoup de mal à monter et les pantalons n'étaient pas à la mode pour elles. Les hommes devaient les aider : tirer, pousser avec des mains quelquefois légères……"
+          ],
+          "author": "— Souvenirs manuscrits de Philippe Beaumatin"
+        },
+        {
+          "type": "subsection-title",
+          "title": "Les voitures du patron"
+        },
+        {
+          "type": "image-grid",
+          "columns": 2,
+          "images": [
+            {
+              "src": "images/dubois-renault-4cv.webp",
+              "alt": "Renault 4 CV noire",
+              "caption": "Une Renault 4 CV, semblable à celle que conduisait M. Dubois pour venir rue de Montmorency."
+            },
+            {
+              "src": "images/dubois-buick.webp",
+              "alt": "Cabriolet Buick noir des années 1950",
+              "caption": "La Buick du patron, bien trop grande pour circuler ou manœuvrer rue de Montmorency."
+            }
+          ]
+        },
+        {
+          "type": "paragraphs",
+          "content": [
+            "Je voyais arriver, tous les matins (ou presque), le patron dans une 4 CV Renault qui semblait heureuse quand il en sortait : 1,97 m et 103 kg…. La Buick ne pouvait pas circuler rue de Montmorency, trop grande : la rue était étroite et il y avait d'autres voitures en stationnement. De toute façon, il n'aurait pas pu manœuvrer pour entrer dans la cour du labo."
+          ],
+          "author": "— Souvenirs manuscrits de Philippe Beaumatin"
+        },
+        {
+          "type": "subsection-title",
+          "title": "Le départ (février - mars 1958)"
+        },
+        {
+          "type": "paragraphs",
+          "content": [
+            "Une fin de mois (fin février 1958), lors de ma remise de paye, je réclamais une augmentation et un titre d'aide-chimiste au lieu de manipulateur. M. Dubois, le patron, me dit carrément que si je ne suis pas satisfait, je n'avais qu'à chercher un emploi ailleurs.",
+            "J'avais 19 ans, le service militaire à l'horizon. Dans son esprit, mon affaire était cuite. Mais grâce à l'aide de mes parents, j'ai trouvé ! Ce qui fait que le mois suivant (je devais à mon employeur un mois de préavis), à la remise de paye :",
+            "« Philippe, vous m'avez demandé une augmentation, je vous l'ai accordée et je vous ai mis aide-chimiste à l'en-tête de votre bulletin. »",
+            "Précautionneusement, je ramasse le tout en le remerciant et je lui dis ceci : « Vous m'avez conseillé le mois dernier de chercher ailleurs, j'ai suivi votre conseil et j'ai trouvé un autre emploi, donc je vous quitte à la fin du mois. »",
+            "Ce dernier mois passé au labo a été terrible, on me faisait la gueule."
+          ],
+          "author": "— Souvenirs manuscrits de Philippe Beaumatin"
+        },
+        {
+          "type": "image-grid",
+          "columns": 2,
+          "images": [
+            {
+              "src": "images/dubois-certificat-travail-1958.webp",
+              "alt": "Certificat de travail de Philippe Beaumatin aux Laboratoires Paul Dubois & Fils, 31 mars 1958",
+              "caption": "Certificat de travail du 31 mars 1958 : employé en qualité d'aide-chimiste du 17 septembre 1956 au 31 mars 1958. « Il nous quitte de son plein gré. »"
+            },
+            {
+              "src": "images/dubois-carte-voeux-1959.webp",
+              "alt": "Carte de visite de Robert Dubois avec ses vœux manuscrits pour 1959",
+              "caption": "Carte de vœux de Robert Dubois pour 1959 (« Très sensible aux vœux de Philippe Beaumatin, le remercie et forme pour lui les vœux les plus sincères pour 1959 »). Commentaire de Philippe : « Comme quoi nous ne nous sommes pas quittés en de si mauvais termes que ça ! »"
+            }
           ]
         }
       ]
