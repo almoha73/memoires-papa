@@ -14,7 +14,7 @@ export default function Memoire() {
   const location = useLocation();
 
   const classeurs = [
-    { id: 1, title: 'Classeur 1', subtitle: "L'Enfance et la Guerre" },
+    { id: 1, title: 'Classeur 1', subtitle: "De l'enfance aux débuts professionnels (1939 – 1965)" },
     { id: 2, title: 'Classeur 2', subtitle: 'À venir...' },
     { id: 3, title: 'Classeur 3', subtitle: 'À venir...' },
   ];
