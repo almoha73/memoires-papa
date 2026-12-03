@@ -33,22 +33,22 @@
           "columns": 4,
           "images": [
             {
-              "src": "images/Eglise-Bihorel1.jpg",
+              "src": "images/Eglise-Bihorel1.webp",
               "alt": "Église de Bihorel",
               "caption": "L'église Notre-Dame-des-Anges."
             },
             {
-              "src": "images/Eglise-Bihorel2.jpg",
+              "src": "images/Eglise-Bihorel2.webp",
               "alt": "Église de Bihorel, autre vue",
               "caption": "Vue intérieure de l'église."
             },
             {
-              "src": "images/mairie-Bihorel.jpg",
+              "src": "images/mairie-Bihorel.webp",
               "alt": "Mairie de Bihorel",
               "caption": "La mairie de Bihorel, témoin de l'époque."
             },
             {
-              "src": "images/Eglise-Bihorel3.jpg",
+              "src": "images/Eglise-Bihorel3.webp",
               "alt": "Intérieur de l'église de Bihorel",
               "caption": "Vue extérieure de l'église."
             }
@@ -66,7 +66,7 @@
           "imagePosition": "left",
           "imageWidth": "1/3",
           "image": {
-            "src": "images/papa1.jpeg",
+            "src": "images/papa1.webp",
             "alt": "Les premiers pas de mon père"
           },
           "content": [
@@ -91,19 +91,19 @@
           "columns": 6,
           "images": [
             {
-              "src": "images/jacques1.jpg",
+              "src": "images/jacques1.webp",
               "alt": "Jacques chez sa grand-mère"
             },
             {
-              "src": "images/jacques2.jpeg",
+              "src": "images/jacques2.webp",
               "alt": "Jacques chez sa grand-mère, autre photo"
             },
             {
-              "src": "images/jacques3.jpg",
+              "src": "images/jacques3.webp",
               "alt": "Jacques chez sa grand-mère"
             },
             {
-              "src": "images/jacques4.jpg",
+              "src": "images/jacques4.webp",
               "alt": "Jacques chez sa grand-mère, autre photo"
             }
           ]
@@ -121,11 +121,11 @@
           "multipleImages": true,
           "images": [
             {
-              "src": "images/papa2.jpg",
+              "src": "images/papa2.webp",
               "alt": "Photo de Philippe enfant"
             },
             {
-              "src": "images/jacques-philippe2.jpg",
+              "src": "images/jacques-philippe2.webp",
               "alt": "Photo de Jacques et Philippe enfants"
             }
           ],
@@ -145,7 +145,7 @@
           "imagePosition": "left",
           "imageWidth": "1/3",
           "image": {
-            "src": "images/jacques-philippe.jpg",
+            "src": "images/jacques-philippe.webp",
             "alt": "Jacques et Philippe en 1942"
           },
           "content": [
@@ -163,7 +163,7 @@
           "imagePosition": "left",
           "imageWidth": "1/2",
           "image": {
-            "src": "images/tantelouise-memere-jacques-papa.jpeg",
+            "src": "images/tantelouise-memere-jacques-papa.webp",
             "alt": "Tante Louise, Mémère, Jacques et Philippe"
           },
           "content": [
@@ -213,23 +213,23 @@
           "columns": 5,
           "images": [
             {
-              "src": "images/horloge1.jpg",
+              "src": "images/horloge1.webp",
               "alt": "Rue du Gros-Horloge, carte postale ancienne 1"
             },
             {
-              "src": "images/horloge2.jpg",
+              "src": "images/horloge2.webp",
               "alt": "Rue du Gros-Horloge, carte postale ancienne 2"
             },
             {
-              "src": "images/horloge3.jpg",
+              "src": "images/horloge3.webp",
               "alt": "Rue du Gros-Horloge, carte postale ancienne 3"
             },
             {
-              "src": "images/horloge4.jpg",
+              "src": "images/horloge4.webp",
               "alt": "Rue du Gros-Horloge, carte postale ancienne 4"
             },
             {
-              "src": "images/horloge5.jpg",
+              "src": "images/horloge5.webp",
               "alt": "Rue du Gros-Horloge, carte postale ancienne 5"
             }
           ]
@@ -251,27 +251,27 @@
           "columns": 5,
           "images": [
             {
-              "src": "images/seminaire-chevilly-larue.jpg",
+              "src": "images/seminaire-chevilly-larue.webp",
               "alt": "Séminaire de Chevilly-Larue pendant la guerre",
               "caption": "Le Séminaire de Chevilly-Larue."
             },
             {
-              "src": "images/seminaire-chevilly-larue2.jpg",
+              "src": "images/seminaire-chevilly-larue2.webp",
               "alt": "Séminaire de Chevilly-Larue, vue 2",
               "caption": "Le Séminaire de Chevilly-Larue (vue 2)."
             },
             {
-              "src": "images/seminaire-chevilly-larue3.jpg",
+              "src": "images/seminaire-chevilly-larue3.webp",
               "alt": "Séminaire de Chevilly-Larue, vue 3",
               "caption": "Le Séminaire de Chevilly-Larue (vue 3)."
             },
             {
-              "src": "images/eglise-chevilly-larue.jpg",
+              "src": "images/eglise-chevilly-larue.webp",
               "alt": "Église de Chevilly-Larue pendant la guerre",
               "caption": "L'église paroissiale."
             },
             {
-              "src": "images/mairie-chevilly-larue.jpg",
+              "src": "images/mairie-chevilly-larue.webp",
               "alt": "Mairie de Chevilly-Larue pendant la guerre",
               "caption": "La Mairie de Chevilly-Larue."
             }
@@ -347,12 +347,12 @@
           "columns": 4,
           "images": [
             {
-              "src": "images/musee-resistance-5033-recto.jpg",
+              "src": "images/musee-resistance-5033-recto.webp",
               "alt": "Plaque commémorative Pont de Tolbiac",
               "caption": "Plaque : \"À la mémoire des aviateurs français qui choisirent ici dans les eaux du fleuve une mort certaine pour épargner Paris\""
             },
             {
-              "src": "images/musee-resistance-5033-verso.jpg",
+              "src": "images/musee-resistance-5033-verso.webp",
               "alt": "Détail plaque Pont de Tolbiac",
               "caption": "Détail : Lieutenant pilote Lamy, Adjudant Balcaen, Sergent Roussarie, Sergent Jouniaux - Groupe de Bombardement F.A.F.L. \"Lorraine\""
             }
@@ -498,7 +498,7 @@
           "imagePosition": "left",
           "imageWidth": "1/3",
           "image": {
-            "src": "images/avis-deces-hellouin.jpg",
+            "src": "images/avis-deces-hellouin.webp",
             "alt": "Avis de décès de Jacques Hellouin"
           },
           "content": [
@@ -589,7 +589,7 @@
           "imagePosition": "right",
           "imageWidth": "1/3",
           "image": {
-            "src": "images/jacques_hellouin.jpg",
+            "src": "images/jacques_hellouin.webp",
             "alt": "Jacques Hellouin"
           },
           "content": [
@@ -608,7 +608,7 @@
           "imagePosition": "left",
           "imageWidth": "1/2",
           "image": {
-            "src": "images/les-americains-arrivent.jpg",
+            "src": "images/les-americains-arrivent.webp",
             "alt": "Les Américains arrivent"
           },
           "content": [
@@ -646,12 +646,12 @@
           "columns": 4,
           "images": [
             {
-              "src": "images/musee-resistance-8227-recto.jpg",
+              "src": "images/musee-resistance-8227-recto.webp",
               "alt": "Monument Dericbourg et Petit le Roy",
               "caption": "Croix commémorative au cimetière de Chevilly-Larue"
             },
             {
-              "src": "images/musee-resistance-8227-verso.jpg",
+              "src": "images/musee-resistance-8227-verso.webp",
               "alt": "Inscription monument Dericbourg et Petit le Roy",
               "caption": "Inscription : \"Ici sont glorieusement tombés le 24 août 1944 le Lieutenant des FFI Jacques Petit le Roy, de retour d'une mission auprès de la Division Leclerc et l'Adjudant-Chef Dericbourg de la Division Leclerc de la Mission de la Délivrance de Paris\""
             }
@@ -706,12 +706,12 @@
           "columns": 4,
           "images": [
             {
-              "src": "images/canope-2530.jpg",
+              "src": "images/canope-2530.webp",
               "alt": "Carte de Chevilly-Larue avec annotations",
               "caption": "Plan de Chevilly-Larue annoté par Marc Ellenberger montrant l'itinéraire de la jeep et les lieux clés"
             },
             {
-              "src": "images/musee-7697.jpg",
+              "src": "images/musee-7697.webp",
               "alt": "Plaque de rue Lieutenant Jacques Petit Le Roy",
               "caption": "Rue du lieutenant Jacques Petit Le Roy (1916-1944), résistant parisien abattu à Chevilly-Larue le 24 août 1944"
             }
@@ -722,7 +722,7 @@
           "imagePosition": "right",
           "imageWidth": "1/2",
           "image": {
-            "src": "images/dericbourg-petit-leroy-mazurie-hellouin.jpg",
+            "src": "images/dericbourg-petit-leroy-mazurie-hellouin.webp",
             "alt": "Plaque commémorative"
           },
           "content": [
@@ -806,7 +806,7 @@
         {
           "type": "centered-portrait",
           "image": {
-            "src": "images/marcel-jolivet.jpg",
+            "src": "images/marcel-jolivet.webp",
             "alt": "Photo de Marcel Jolivet",
             "caption": "Marcel Jolivet (1924-1944)",
             "aspectRatio": "9/16"
@@ -829,22 +829,22 @@
           "columns": 4,
           "images": [
             {
-              "src": "images/dessin1.jpg",
+              "src": "images/dessin1.webp",
               "alt": "Dessin d'enfant 1",
               "caption": "Un des premiers dessins de mon père."
             },
             {
-              "src": "images/dessin2.jpg",
+              "src": "images/dessin2.webp",
               "alt": "Dessin d'enfant 2",
               "caption": "Un autre aperçu de sa créativité enfantine."
             },
             {
-              "src": "images/lettre-noel1.jpg",
+              "src": "images/lettre-noel1.webp",
               "alt": "Lettre au Père Noël 1",
               "caption": "Première lettre au Père Noël."
             },
             {
-              "src": "images/lettre-noel2.jpg",
+              "src": "images/lettre-noel2.webp",
               "alt": "Lettre au Père Noël 2",
               "caption": "Deuxième lettre au Père Noël."
             }
@@ -861,7 +861,7 @@
           "columns": 1,
           "images": [
             {
-              "src": "images/evolution_demographique.jpg",
+              "src": "images/evolution_demographique.webp",
               "alt": "Infographie de l'évolution démographique de Chevilly-Larue",
               "caption": "L'évolution démographique de Chevilly-Larue, d'un village agricole à une ville moderne."
             }
@@ -924,7 +924,7 @@
           "imagePosition": "left",
           "imageWidth": "1/2",
           "image": {
-            "src": "images/le_dieu_qui_bouge.jpg",
+            "src": "images/le_dieu_qui_bouge.webp",
             "alt": "Tract pour la pièce de théâtre Le Dieu Qui Bouge"
           },
           "content": [
@@ -942,12 +942,12 @@
           "columns": 2,
           "images": [
             {
-              "src": "images/jacques_copains_velo.jpg",
+              "src": "images/jacques_copains_velo.webp",
               "alt": "Jacques avec ses copains à bicyclette",
               "caption": "Jacques (14-15 ans) avec ses copains à bicyclette."
             },
             {
-              "src": "images/philippe_classe_48_49.jpg",
+              "src": "images/philippe_classe_48_49.webp",
               "alt": "Photo de classe de Philippe 1948-1949",
               "caption": "Photo de classe de Philippe (9-10 ans), année scolaire 1948-1949."
             }
@@ -975,7 +975,7 @@
           "imagePosition": "center",
           "imageWidth": "1/2",
           "image": {
-            "src": "images/ecole_chevilly_cropped.jpg",
+            "src": "images/ecole_chevilly_cropped.webp",
             "alt": "Classe de Chevilly-Larue",
             "caption": "Photographie de classe, Chevilly-Larue."
           },
@@ -992,7 +992,7 @@
           "imagePosition": "center",
           "imageWidth": "1/2",
           "image": {
-            "src": "images/eleves_prairie.jpg",
+            "src": "images/eleves_prairie.webp",
             "alt": "Photo de classe dans la prairie"
           },
           "content": [
@@ -1008,11 +1008,11 @@
           "columns": 2,
           "images": [
             {
-              "src": "images/le_patissier.jpg",
+              "src": "images/le_patissier.webp",
               "alt": "Texte Le pâtissier par Philippe Beaumatin"
             },
             {
-              "src": "images/journal_joyeux.jpg",
+              "src": "images/journal_joyeux.webp",
               "alt": "Couverture du journal Joyeux"
             }
           ]
@@ -1033,7 +1033,7 @@
           "imagePosition": "left",
           "imageWidth": "1/2",
           "image": {
-            "src": "images/le_vent.jpg",
+            "src": "images/le_vent.webp",
             "alt": "Poème manuscrit Le Vent"
           },
           "content": [
@@ -1054,11 +1054,11 @@
           "columns": 2,
           "images": [
             {
-              "src": "images/la_gerbe.jpg",
+              "src": "images/la_gerbe.webp",
               "alt": "Couverture de la revue La Gerbe, juin 1950"
             },
             {
-              "src": "images/berceuse.jpg",
+              "src": "images/berceuse.webp",
               "alt": "Poème Berceuse"
             }
           ]
@@ -1087,7 +1087,7 @@
           "imagePosition": "right",
           "imageWidth": "1/3",
           "image": {
-            "src": "images/soeur_gabrielle.jpg",
+            "src": "images/soeur_gabrielle.webp",
             "alt": "Sœur Gabrielle"
           },
           "content": [
@@ -1099,7 +1099,7 @@
           "imagePosition": "left",
           "imageWidth": "1/2",
           "image": {
-            "src": "images/soeur_gabrielle_portrait.jpg",
+            "src": "images/soeur_gabrielle_portrait.webp",
             "alt": "Sœur Gabrielle (portrait d'époque)"
           },
           "content": [
@@ -1125,7 +1125,7 @@
         {
           "type": "paragraphs",
           "content": [
-            "<div class=\"grid grid-cols-2 gap-6 sm:gap-12 mt-2\"><div class=\"flex items-center justify-center p-2\"><img src=\"images/menu_diner.jpg\" class=\"w-full h-auto object-contain rounded-lg shadow-md max-h-[400px] lightbox-trigger cursor-pointer\" alt=\"Menu Déjeuner\"/></div><div class=\"flex items-center justify-center p-2\"><img src=\"images/menu_dejeuner.jpg\" class=\"w-full h-auto object-contain rounded-lg shadow-md max-h-[400px] lightbox-trigger cursor-pointer\" alt=\"Menu Dîner\"/></div><div class=\"text-center bg-amber-50/30 p-3 sm:p-6 rounded-lg border border-amber-100 shadow-sm h-full\"><strong class=\"text-base sm:text-xl font-serif-handwritten text-amber-900 border-b border-amber-200/50 pb-1 sm:pb-2 mb-2 sm:mb-4 inline-block\">Déjeuner</strong><br><span class=\"leading-relaxed sm:leading-loose text-color-2 text-xs sm:text-base\">Hors d'œuvre variés<br>Truites « Muguette »<br>Lapin sauce Madère<br>« Sourire de Françoise »<br>Gigue Normande<br>Haricots Maître d'Hôtel<br>Salade<br>Le Plateau de Fromages<br>Pièce Montée<br>Corbeille de Fruits</span><br><br><em class=\"text-[10px] sm:text-sm text-amber-700/80 mt-2 sm:mt-4 block\">Vins fins - Café - Liqueurs</em></div><div class=\"text-center bg-amber-50/30 p-3 sm:p-6 rounded-lg border border-amber-100 shadow-sm h-full\"><strong class=\"text-base sm:text-xl font-serif-handwritten text-amber-900 border-b border-amber-200/50 pb-1 sm:pb-2 mb-2 sm:mb-4 inline-block\">Dîner</strong><br><span class=\"leading-relaxed sm:leading-loose text-color-2 text-xs sm:text-base\">Potage Velouté<br>Galantine de Volailles au porto<br>Langue sauce piquante<br>« Au bonheur de la Communiante »<br>Chapons du Mans<br>Petits pois à la Française<br>Salade<br>Gâteaux Assortis<br>Bombe Glacée</span><br><br><em class=\"text-[10px] sm:text-sm text-amber-700/80 mt-2 sm:mt-4 block\">Vins fins - Champagne<br>Café - Liqueurs</em><br><br><span class=\"text-[9px] sm:text-xs text-amber-700/60 font-serif-handwritten block pt-2 sm:pt-4 mt-2 sm:mt-4\">Souvenir de Communion - Monsieur Philippe Beaumatin</span></div></div>"
+            "<div class=\"grid grid-cols-2 gap-6 sm:gap-12 mt-2\"><div class=\"flex items-center justify-center p-2\"><img src=\"images/menu_diner.webp\" class=\"w-full h-auto object-contain rounded-lg shadow-md max-h-[400px] lightbox-trigger cursor-pointer\" alt=\"Menu Déjeuner\"/></div><div class=\"flex items-center justify-center p-2\"><img src=\"images/menu_dejeuner.webp\" class=\"w-full h-auto object-contain rounded-lg shadow-md max-h-[400px] lightbox-trigger cursor-pointer\" alt=\"Menu Dîner\"/></div><div class=\"text-center bg-amber-50/30 p-3 sm:p-6 rounded-lg border border-amber-100 shadow-sm h-full\"><strong class=\"text-base sm:text-xl font-serif-handwritten text-amber-900 border-b border-amber-200/50 pb-1 sm:pb-2 mb-2 sm:mb-4 inline-block\">Déjeuner</strong><br><span class=\"leading-relaxed sm:leading-loose text-color-2 text-xs sm:text-base\">Hors d'œuvre variés<br>Truites « Muguette »<br>Lapin sauce Madère<br>« Sourire de Françoise »<br>Gigue Normande<br>Haricots Maître d'Hôtel<br>Salade<br>Le Plateau de Fromages<br>Pièce Montée<br>Corbeille de Fruits</span><br><br><em class=\"text-[10px] sm:text-sm text-amber-700/80 mt-2 sm:mt-4 block\">Vins fins - Café - Liqueurs</em></div><div class=\"text-center bg-amber-50/30 p-3 sm:p-6 rounded-lg border border-amber-100 shadow-sm h-full\"><strong class=\"text-base sm:text-xl font-serif-handwritten text-amber-900 border-b border-amber-200/50 pb-1 sm:pb-2 mb-2 sm:mb-4 inline-block\">Dîner</strong><br><span class=\"leading-relaxed sm:leading-loose text-color-2 text-xs sm:text-base\">Potage Velouté<br>Galantine de Volailles au porto<br>Langue sauce piquante<br>« Au bonheur de la Communiante »<br>Chapons du Mans<br>Petits pois à la Française<br>Salade<br>Gâteaux Assortis<br>Bombe Glacée</span><br><br><em class=\"text-[10px] sm:text-sm text-amber-700/80 mt-2 sm:mt-4 block\">Vins fins - Champagne<br>Café - Liqueurs</em><br><br><span class=\"text-[9px] sm:text-xs text-amber-700/60 font-serif-handwritten block pt-2 sm:pt-4 mt-2 sm:mt-4\">Souvenir de Communion - Monsieur Philippe Beaumatin</span></div></div>"
           ]
         }
       ]
@@ -1139,7 +1139,7 @@
           "columns": 1,
           "images": [
             {
-              "src": "images/ecole_choisy.jpg",
+              "src": "images/ecole_choisy.webp",
               "alt": "Photo de classe à Chevilly-Larue",
               "caption": "Classe à Chevilly-Larue. Sur le mur du fond, on peut lire la devise : « REGARDER EN HAUT APPRENDRE AU DELA CHERCHER A S'ELEVER TOU... »"
             }
@@ -1156,7 +1156,7 @@
           "columns": 1,
           "images": [
             {
-              "src": "images/ecole_choisy_50_51.jpg",
+              "src": "images/ecole_choisy_50_51.webp",
               "alt": "Photo de classe 1950-1951 à Chevilly-Larue",
               "caption": "Photo de classe à Chevilly-Larue pour l'année scolaire 1950-1951. Philippe se trouve au dernier rang, deuxième en partant de la droite."
             }
@@ -1173,7 +1173,7 @@
           "columns": 1,
           "images": [
             {
-              "src": "images/professeurs_choisy.jpg",
+              "src": "images/professeurs_choisy.webp",
               "alt": "Les professeurs de 3ème à Choisy-le-Roi",
               "caption": "Les professeurs à Choisy-le-Roi en 1953, lorsque Philippe était en 3ème et avait 14 ans."
             }
@@ -1227,7 +1227,7 @@
           "centered": true,
           "images": [
             {
-              "src": "images/institut-arsonval-certificat.jpg",
+              "src": "images/institut-arsonval-certificat.webp",
               "alt": "Certificat de scolarité de Philippe Beaumatin à l'Institut d'Arsonval, 1954",
               "caption": "Certificat de scolarité délivré à Philippe Beaumatin le 20 septembre 1954, signé du directeur Édouard Soulebeau. Cliquer pour agrandir."
             }
@@ -1238,12 +1238,12 @@
           "columns": 2,
           "images": [
             {
-              "src": "images/institut-arsonval-photo-classe.jpg",
+              "src": "images/institut-arsonval-photo-classe.webp",
               "alt": "Photo de classe de l'Institut d'Arsonval",
               "caption": "Photo de classe de l'Institut d'Arsonval. Au centre, le directeur en costume sombre. Au dos de la photo est écrit « Souvenir d'Arsonval »."
             },
             {
-              "src": "images/institut-arsonval-dedicaces.jpg",
+              "src": "images/institut-arsonval-dedicaces.webp",
               "alt": "Page de dédicaces et de signatures des élèves de l'Institut d'Arsonval",
               "caption": "Page de dédicaces et de signatures des élèves."
             }
@@ -1290,7 +1290,7 @@
           "imagePosition": "left",
           "imageWidth": "1/3",
           "image": {
-            "src": "images/mariage-jacques-andree.jpg",
+            "src": "images/mariage-jacques-andree.webp",
             "alt": "Calendrier 1955 - Mariage de Jacques et Andrée"
           },
           "content": [
@@ -1309,12 +1309,12 @@
           "columns": 2,
           "images": [
             {
-              "src": "images/mairie-15e.jpg",
+              "src": "images/mairie-15e.webp",
               "alt": "Mairie du XVe arrondissement de Paris",
               "caption": "La mairie du XVe arrondissement."
             },
             {
-              "src": "images/rue-quatre-freres-peignot.jpg",
+              "src": "images/rue-quatre-freres-peignot.webp",
               "alt": "Rue des Quatre-Frères-Peignot",
               "caption": "La rue des Quatre-Frères-Peignot où habitait Andrée."
             }
@@ -1332,12 +1332,12 @@
           "columns": 2,
           "images": [
             {
-              "src": "images/mariage-jacques-andree-souvenir1.jpg",
+              "src": "images/mariage-jacques-andree-souvenir1.webp",
               "alt": "Souvenir du mariage de Jacques et Andrée 1",
               "caption": "Souvenir du mariage."
             },
             {
-              "src": "images/mariage-jacques-andree-souvenir2.jpg",
+              "src": "images/mariage-jacques-andree-souvenir2.webp",
               "alt": "Souvenir du mariage de Jacques et Andrée 2",
               "caption": "Souvenir du mariage."
             }
@@ -1348,12 +1348,12 @@
           "columns": 2,
           "images": [
             {
-              "src": "images/mariage-jacques-andree-menu-dejeuner.jpg",
+              "src": "images/mariage-jacques-andree-menu-dejeuner.webp",
               "alt": "Menu du déjeuner de mariage de Jacques et Andrée",
               "caption": "Menu du déjeuner, daté du 6 octobre 1955, avec un mot manuscrit de la mariée : « Merci pour mon bonheur... à un petit nouveau... Ô mon cher papa, merci. »"
             },
             {
-              "src": "images/mariage-jacques-andree-menu-diner.jpg",
+              "src": "images/mariage-jacques-andree-menu-diner.webp",
               "alt": "Menu du dîner de mariage de Jacques et Andrée",
               "caption": "Menu du dîner, au nom de « Monsieur Marcel Beaumatin »."
             }

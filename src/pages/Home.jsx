@@ -2,9 +2,27 @@ import { Link } from 'react-router-dom';
 import OptimizedImage from '@/components/OptimizedImage';
 
 const collages = [
-  { src: '/images/tantelouise-memere-jacques-papa.jpeg', alt: 'Tantelouise, Mémère et Jacques avec Papa', rotate: '-rotate-6', top: 'top-6', left: 'left-0' },
-  { src: '/images/papa2.jpg', alt: 'Philippe Beaumatin', rotate: 'rotate-2', top: 'top-0', left: 'left-[34%]' },
-  { src: '/images/jacques-philippe.jpg', alt: 'Jacques et Philippe', rotate: 'rotate-6', top: 'top-8', left: 'right-0' },
+  {
+    src: '/images/tantelouise-memere-jacques-papa.webp',
+    alt: 'Tantelouise, Mémère et Jacques avec Papa',
+    rotate: '-rotate-3 sm:-rotate-6',
+    pos: 'sm:top-6 sm:left-0',
+    zIndex: 5,
+  },
+  {
+    src: '/images/papa2.webp',
+    alt: 'Philippe Beaumatin',
+    rotate: 'rotate-1 sm:rotate-2',
+    pos: 'sm:top-0 sm:left-[34%]',
+    zIndex: 10,
+  },
+  {
+    src: '/images/jacques-philippe.webp',
+    alt: 'Jacques et Philippe',
+    rotate: 'rotate-3 sm:rotate-6',
+    pos: 'sm:top-8 sm:right-0',
+    zIndex: 5,
+  },
 ];
 
 export default function Home() {
@@ -12,7 +30,7 @@ export default function Home() {
     <div className="container mx-auto max-w-7xl px-4 py-14">
 
       <div className="text-center mb-10 animate-fade-up">
-        <p className="font-typewriter text-xs tracking-[0.35em] uppercase text-color-2/70 mb-3">
+        <p className="font-typewriter text-xs tracking-[0.35em] uppercase text-color-2/80 mb-3">
           Album de famille
         </p>
         <h2 className="font-serif-handwritten text-5xl md:text-6xl text-color-1 mb-4">
@@ -23,17 +41,19 @@ export default function Home() {
         </p>
       </div>
 
-      <div className="relative h-72 sm:h-96 max-w-3xl mx-auto mb-16">
+      {/* Responsive scrapbook collage: 3-column row on mobile, overlapping polaroids on sm+ */}
+      <div className="grid grid-cols-3 gap-3 items-center max-w-md mx-auto mb-12 sm:block sm:relative sm:h-96 sm:max-w-3xl sm:mb-16">
         {collages.map((photo, idx) => (
           <div
             key={idx}
-            className={`absolute w-40 sm:w-56 ${photo.rotate} ${photo.top} ${photo.left} hover:z-20 hover:scale-105 transition-transform duration-300`}
-            style={{ zIndex: idx === 1 ? 10 : 5 }}
+            className={`relative sm:absolute sm:w-56 ${photo.rotate} ${photo.pos} hover:z-20 hover:scale-105 transition-transform duration-300`}
+            style={{ zIndex: photo.zIndex }}
           >
-            <span className="tape tape--tl" />
+            <span className="hidden sm:block tape tape--tl" />
             <OptimizedImage
               src={photo.src}
               alt={photo.alt}
+              caption={photo.alt}
               taped={idx === 1}
               imageClassName="w-full h-auto object-cover"
             />
@@ -60,16 +80,16 @@ export default function Home() {
         <div className="grid sm:grid-cols-2 gap-6">
           <Link
             to="/timeline"
-            className="paper-card rounded-sm p-6 text-center group hover:-translate-y-1 transition-transform duration-300"
+            className="paper-card rounded-sm p-6 text-center group hover:-translate-y-1 transition-transform duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-color-3"
           >
-            <p className="font-typewriter text-xs tracking-widest uppercase text-color-2/70 mb-2">Parcourir</p>
+            <p className="font-typewriter text-xs tracking-widest uppercase text-color-2/80 mb-2">Parcourir</p>
             <h4 className="font-serif-handwritten text-3xl text-color-1 group-hover:text-color-3 transition-colors">Chronologie</h4>
           </Link>
           <Link
             to="/memoire"
-            className="paper-card rounded-sm p-6 text-center group hover:-translate-y-1 transition-transform duration-300"
+            className="paper-card rounded-sm p-6 text-center group hover:-translate-y-1 transition-transform duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-color-3"
           >
-            <p className="font-typewriter text-xs tracking-widest uppercase text-color-2/70 mb-2">Lire</p>
+            <p className="font-typewriter text-xs tracking-widest uppercase text-color-2/80 mb-2">Lire</p>
             <h4 className="font-serif-handwritten text-3xl text-color-1 group-hover:text-color-3 transition-colors">Mémoires</h4>
           </Link>
         </div>

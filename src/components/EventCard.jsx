@@ -5,7 +5,7 @@ export default function EventCard({ event, index, isInsideModal = false }) {
   const cardId = event.id || `event-${index}`;
 
   return (
-    <div id={cardId} className="mb-10">
+    <div id={cardId} className="event-anchor mb-10">
       <div className="paper-card rounded-sm p-6 lg:p-10">
         <div className="flex items-center justify-between gap-4 mb-3">
           <span className="stamp text-xs">{event.date}</span>

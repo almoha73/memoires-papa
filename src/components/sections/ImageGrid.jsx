@@ -14,7 +14,7 @@ export default function ImageGrid({ section }) {
             <div className={`mt-6 mx-auto space-y-6 ${section.className || 'max-w-sm'}`}>
                 {section.images.map((img, idx) => (
                     <figure key={idx}>
-                        <OptimizedImage src={img.src} alt={img.alt} />
+                        <OptimizedImage src={img.src} alt={img.alt} caption={img.caption} />
                         {img.caption && (
                             <figcaption className="text-lg text-center font-handwritten text-color-2/90 mt-2 px-2">
                                 {img.caption}
@@ -37,6 +37,7 @@ export default function ImageGrid({ section }) {
                     <OptimizedImage
                         src={img.src}
                         alt={img.alt}
+                        caption={img.caption}
                     />
                     {img.caption && (
                         <p className="text-lg text-center font-handwritten text-color-2/90 mt-2 px-2">{img.caption}</p>

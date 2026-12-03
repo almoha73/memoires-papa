@@ -21,7 +21,9 @@
 }
 
 /* Scroll margin for anchor navigation to account for sticky header */
-[id^="event-"] {
+[id^="event-"],
+[id^="timeline-event-"],
+.event-anchor {
   scroll-margin-top: 96px;
 }
 

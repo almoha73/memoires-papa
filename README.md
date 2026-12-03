@@ -1,16 +1,51 @@
-# React + Vite
+# L'histoire d'une vie — Mémoires de Philippe Beaumatin
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site familial interactif présentant les mémoires chronologiques de Philippe Beaumatin (de 1939 à aujourd'hui), illustrés par des photographies, lettres et documents d'archives dans une mise en page inspirée d'un album de souvenirs (*scrapbook*).
 
-Currently, two official plugins are available:
+## Fonctionnalités
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Accueil** : présentation et collage photographique d'époque.
+- **Chronologie** : frise chronologique interactive avec recherche par mot-clé et lecture détaillée en modale.
+- **Mémoires** : lecture continue organisée par classeurs, sommaire fixe sur ordinateur et repliable sur mobile, recherche plein texte insensible aux accents, et bouton « retour en haut ».
+- **Visionneuse d'archives (Lightbox)** : agrandissement au clic ou au clavier, légendes, navigation précédent/suivant et mode zoom pour lire les documents manuscrits.
 
-## React Compiler
+## Stack technique
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 19** & **React Router 7**
+- **Vite 7**
+- **Tailwind CSS 3**
+- **Vitest** & **Testing Library**
+- Déploiement prévu sur **Vercel** (configuration SPA dans `vercel.json`).
 
-## Expanding the ESLint configuration
+## Démarrage en local
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev       # Serveur local sur http://localhost:5173
+```
+
+### Autres commandes
+
+```bash
+npm run build     # Build de production (dist/)
+npm run preview   # Prévisualisation du build
+npm run lint      # Vérification ESLint
+npm test          # Tests unitaires Vitest
+```
+
+## Organisation du projet
+
+```text
+public/
+  data/timeline.json   # Source unique du contenu (chapitres, textes, légendes)
+  images/              # Photographies et documents d'archives (format WebP)
+src/
+  pages/               # Home, Timeline, Memoire
+  components/          # Header, Layout, EventCard, Lightbox, Modales, BackToTop
+  components/sections/ # Composants de rendu par type de section JSON
+  context/             # LightboxContext (galerie globale)
+  hooks/               # useTimeline (chargement avec cache en mémoire)
+  utils/               # eventSearch (recherche plein texte)
+```
+
+Pour les conventions détaillées (types de sections JSON, règles d'optimisation d'images, ancres), voir [AGENTS.md](./AGENTS.md).
