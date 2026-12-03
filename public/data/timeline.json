@@ -1618,7 +1618,7 @@
       ]
     },
     {
-      "date": "AVRIL 1958 - JUIN 1959",
+      "date": "AVRIL 1958 - OCTOBRE 1962",
       "title": "Le C.N.R.S. et le C.E.C.M.",
       "quote": "J'ai donc commencé à travailler au C.N.R.S. par une semaine de congés ! Cela me changeait radicalement de chez Dubois.",
       "sections": [
@@ -1700,6 +1700,48 @@
           ]
         },
         {
+          "type": "subsection-title",
+          "title": "Certificats de travail et retour au C.N.R.S. après l'armée (1961 - 1962)"
+        },
+        {
+          "type": "paragraphs",
+          "content": [
+            "Après son départ pour le service militaire fin février 1959, Philippe retrouve le C.N.R.S. à son retour d'Algérie : il est affecté au Centre d'Études de Chimie Métallurgique de Vitry en qualité de chimiste adjoint du 15 juillet 1961 au 31 octobre 1962, alors qu'il réside désormais au 10, rue Fustel de Coulanges (Résidence du Parc) à Massy."
+          ]
+        },
+        {
+          "type": "image-grid",
+          "columns": 2,
+          "images": [
+            {
+              "src": "images/cnrs-certificat-cepa-1961.webp",
+              "alt": "Certificat de travail signé Henri Moureu (C.E.P.A.) du 20 juillet 1961",
+              "caption": "Certificat de travail du C.E.P.A. (Section « Matériaux et Corrosion ») pour la période du 1er avril 1958 au 28 février 1959, signé Henri Moureu (Membre de l'Institut) : « Je n'ai eu qu'à me louer de son travail et de sa collaboration. »"
+            },
+            {
+              "src": "images/cnrs-certificat-1962.webp",
+              "alt": "Certificat du C.N.R.S. du 6 novembre 1962 (C.E.C.M. Vitry)",
+              "caption": "Certificat du C.N.R.S. (6 novembre 1962) attestant l'emploi de Philippe comme chimiste adjoint au C.E.C.M. de Vitry du 15 juillet 1961 au 31 octobre 1962."
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "columns": 2,
+          "images": [
+            {
+              "src": "images/cnrs-bulletin-1961-12.webp",
+              "alt": "Bulletin de paye C.N.R.S. de décembre 1961",
+              "caption": "Bulletin de paye C.N.R.S. de décembre 1961 (1 088,70 NF net avec prime de recherche du 2e semestre — adresse à Massy)."
+            },
+            {
+              "src": "images/cnrs-prime-1961-12.webp",
+              "alt": "Bulletin de prime unique exceptionnelle C.N.R.S. de décembre 1961",
+              "caption": "Bulletin de prime unique exceptionnelle C.N.R.S. de décembre 1961 (60,00 NF net)."
+            }
+          ]
+        },
+        {
           "type": "explanation-box",
           "title": "Les scientifiques rencontrés au C.E.C.M.",
           "content": [
@@ -1714,6 +1756,69 @@
           "content": [
             "<strong>Le chalumeau à plasma :</strong> permet d'atteindre plusieurs milliers de degrés pour fondre et tester les oxydes réfractaires (comme ceux de terres rares préparés par Philippe) destinés à résister aux températures extrêmes de l'aérospatiale et du nucléaire.<br><br>",
             "<strong>La méthode de la zone fondue :</strong> inventée dans les années 1950 par W. G. Pfann, elle consiste à faire fondre une étroite zone d'un barreau métallique ou d'un oxyde par chauffage à induction, puis à déplacer lentement cette zone fondue d'un bout à l'autre. Les impuretés migrent avec la phase liquide vers l'extrémité, permettant d'obtenir des cristaux d'une pureté exceptionnelle (jusqu'à 99,999 %)."
+          ]
+        }
+      ]
+    },
+    {
+      "date": "DÉCEMBRE 1962 - MAI 1964",
+      "title": "Tréfimétaux et Bureaux d'Études Peeters (Technologie Nucléaire)",
+      "sections": [
+        {
+          "type": "subsection-title",
+          "title": "Tréfimétaux — Centre de Recherches d'Antony (décembre 1962 - janvier 1963)"
+        },
+        {
+          "type": "paragraphs",
+          "content": [
+            "Après le C.N.R.S., Philippe effectue un bref passage au Centre de Recherches de la société <strong>Tréfimétaux</strong> (15, rue du Moulin à Antony) en qualité de chimiste métallurgiste (coefficient 225), du 20 décembre 1962 au 11 janvier 1963."
+          ]
+        },
+        {
+          "type": "image-grid",
+          "columns": 3,
+          "images": [
+            {
+              "src": "images/trefimetaux-certificat-1963.webp",
+              "alt": "Certificat de travail Tréfimétaux du 11 janvier 1963",
+              "caption": "Certificat de travail Tréfimétaux (11 janvier 1963), signé Jean Hérenguel, Directeur du Centre de Recherches d'Antony."
+            },
+            {
+              "src": "images/trefimetaux-bulletin-1962-12.webp",
+              "alt": "Bulletin de paye Tréfimétaux de décembre 1962",
+              "caption": "Bulletin de salaire Tréfimétaux de décembre 1962 (340,00 NF net payé)."
+            },
+            {
+              "src": "images/trefimetaux-bulletin-1963-01.webp",
+              "alt": "Bulletin de paye Tréfimétaux de janvier 1963 (solde de tout compte)",
+              "caption": "Bulletin de janvier 1963 « pour solde de tout compte » (347,53 NF)."
+            }
+          ]
+        },
+        {
+          "type": "subsection-title",
+          "title": "Bureaux d'Études Peeters — Technologie Nucléaire (janvier 1963 - mai 1964)"
+        },
+        {
+          "type": "paragraphs",
+          "content": [
+            "Dès le 12 janvier 1963, Philippe rejoint les <strong>Bureaux d'Études Peeters — Technologie Nucléaire</strong> (au Pecq, Seine-et-Oise) en qualité d'Agent Technique Chimiste 3e catégorie (coefficient 271), où il reste jusqu'au 30 mai 1964."
+          ]
+        },
+        {
+          "type": "image-grid",
+          "columns": 2,
+          "images": [
+            {
+              "src": "images/peeters-certificat-1964.webp",
+              "alt": "Certificat de travail des Bureaux d'Études Peeters (Technologie Nucléaire) du 30 mai 1964",
+              "caption": "Certificat de travail du 30 mai 1964 (Le Pecq) : « période durant laquelle il nous a donné, tant du point de vue professionnel qu'humain, entière satisfaction. »"
+            },
+            {
+              "src": "images/peeters-bulletin-1964-01.webp",
+              "alt": "Bulletin de salaire des Bureaux d'Études Peeters de janvier 1964",
+              "caption": "Bulletin de salaire de janvier 1964 (Chimiste, 1 187,80 NF net à payer)."
+            }
           ]
         }
       ]
