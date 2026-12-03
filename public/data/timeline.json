@@ -1452,6 +1452,90 @@
             "Le directeur du labo était Essayeur de la Banque de France. Le coffre-fort dans lequel je mettais ma « boîte à outils » était énorme (2 ou 3 m³). Il y avait plein de choses qui étaient pour moi inimaginables : des lingots de toute nature (platine, or et argent), du matériel de table en argent à expertiser, même des… dentiers !!! Je m'amusais à prendre dans mes mains ce que j'imaginais le plus précieux et j'en étais propriétaire l'espace d'un instant. Le coffre-fort devait être manipulé avec d'extrêmes précautions car une manipulation douteuse des portes déclenchait une alarme qui pouvait être transmise au commissariat le plus proche."
           ],
           "author": "— Souvenirs manuscrits de Philippe Beaumatin"
+        },
+        {
+          "type": "subsection-title",
+          "title": "Embauche et bulletins de salaires (1956 - 1957)"
+        },
+        {
+          "type": "image-grid",
+          "columns": 2,
+          "images": [
+            {
+              "src": "images/dubois-conditions-embauche-1956.webp",
+              "alt": "Conditions d'embauche manuscrites des Laboratoires Paul Dubois & Fils signées Robert Dubois",
+              "caption": "Conditions d'embauche écrites par Robert Dubois : lundi au vendredi 8h–12h et 13h30–17h30, samedi-dimanche repos, salaire de début 27 000 F, un mois à l'essai."
+            },
+            {
+              "src": "images/dubois-attestation-1956.webp",
+              "alt": "Attestation d'emploi de Philippe Beaumatin aux Laboratoires Paul Dubois & Fils, 25 octobre 1956",
+              "caption": "Attestation d'emploi du 25 octobre 1956 : « employé dans nos Laboratoires en tant que Manipulateur », signée Robert Dubois (18, rue de Montmorency, Paris 3e)."
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "columns": 4,
+          "images": [
+            {
+              "src": "images/dubois-bulletin-1956-09.webp",
+              "alt": "Bulletin de salaire de Philippe Beaumatin, septembre 1956",
+              "caption": "Septembre 1956 (demi-mois) : 13 278 F versés."
+            },
+            {
+              "src": "images/dubois-bulletin-1956-11.webp",
+              "alt": "Bulletin de salaire de Philippe Beaumatin, novembre 1956",
+              "caption": "Novembre 1956 (30 000 F fixe + 5 h sup.) : 29 940 F versés."
+            },
+            {
+              "src": "images/dubois-bulletin-1956-12.webp",
+              "alt": "Bulletin de salaire de Philippe Beaumatin, décembre 1956",
+              "caption": "Décembre 1956 (avec 3 000 F d’étrennes) : 33 982 F versés."
+            },
+            {
+              "src": "images/dubois-bulletin-1957-12.webp",
+              "alt": "Bulletin de salaire de Philippe Beaumatin, décembre 1957",
+              "caption": "Décembre 1957 (40 000 F fixe + primes) : 53 920 F versés."
+            }
+          ]
+        },
+        {
+          "type": "subsection-title",
+          "title": "La coupellation et les lingots d'or"
+        },
+        {
+          "type": "paragraphs",
+          "content": [
+            "Mon passage dans ce laboratoire qui m'a largement exploité et dont les souvenirs sont considérables (de plus, c'était mon premier emploi !) m'amène à ennuyer mon lecteur avec des précisions analytiques qui m'ont marqué. Je rappelle aussi que je manipulais du matériel extrêmement coûteux.",
+            "Or donc, un jour j'ai été amené à voir ce que faisaient une partie des ouvriers du labo. On me les présentait comme ouvriers, je dirais aujourd'hui que c'était des techniciens en qui il fallait avoir toute confiance.",
+            "Je revois « le gars » prélever des copeaux d'or sur un lingot avec une perceuse électrique !! Moi qui manipulais ces lingots, en cachette, le soir, avec mes petites mains « caressantes » quand je mettais au coffre le matériel précieux du labo.",
+            "J'ai donc assisté à une coupellation. Et je revois encore aujourd'hui se produire le phénomène de l'éclair. Tout ce qui brille n'est pas or, dit-on, mais en l'occurrence, c'était bien pire que cela !!"
+          ],
+          "author": "— Souvenirs manuscrits de Philippe Beaumatin"
+        },
+        {
+          "type": "image-grid",
+          "columns": 2,
+          "images": [
+            {
+              "src": "images/dubois-essai-lingot-or.webp",
+              "alt": "Bulletin d'essai des Laboratoires Paul Dubois & Fils (4 août 1952) et lingot d'or 999,9‰",
+              "caption": "Bulletin d'essai du 4 août 1952 (signé Robert Dubois) et lingot d'or fin 999,9‰ (1 kg) portant le poinçon « Les Fils de Paul Dubois »."
+            },
+            {
+              "src": "images/dubois-lingot-lyon-alemand.webp",
+              "alt": "Lingot d'or 999,9‰ du Comptoir Lyon-Alemand Paris",
+              "caption": "Lingot d'or fin 999,9‰ du Comptoir Lyon-Alemand (Paris), numéroté et poinçonné."
+            }
+          ]
+        },
+        {
+          "type": "explanation-box",
+          "title": "La coupellation et le « phénomène de l'éclair »",
+          "content": [
+            "La <strong>coupellation</strong> est la méthode d'analyse de référence utilisée par les essayeurs de la Banque de France pour déterminer le titre exact d'un lingot d'or ou d'argent : l'échantillon (les copeaux prélevés sur le lingot) est fondu avec du plomb dans un petit creuset poreux appelé <em>coupelle</em>, à environ 1 000 °C.<br><br>",
+            "Les métaux non précieux s'oxydent et sont absorbés par la coupelle. Au tout dernier instant, lorsque la fine pellicule d'oxyde de plomb disparaît d'un coup, le globule d'or ou d'argent pur restant émet un brusque éclat lumineux très vif : c'est le célèbre <strong>« phénomène de l'éclair »</strong> (ou <em>fulguration</em>), qui signale que l'affinage est achevé."
+          ]
         }
       ]
     },
