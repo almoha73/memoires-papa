@@ -1218,18 +1218,27 @@
       ]
     },
     {
-      "date": "20 SEPTEMBRE 1954",
+      "date": "1954 - 1956",
       "title": "L'Institut d'Arsonval et son fondateur",
       "sections": [
         {
           "type": "image-grid",
-          "columns": 1,
-          "centered": true,
+          "columns": 3,
           "images": [
             {
               "src": "images/institut-arsonval-certificat.webp",
-              "alt": "Certificat de scolarité de Philippe Beaumatin à l'Institut d'Arsonval, 1954",
-              "caption": "Certificat de scolarité délivré à Philippe Beaumatin le 20 septembre 1954, signé du directeur Édouard Soulebeau. Cliquer pour agrandir."
+              "alt": "Certificat de scolarité de Philippe Beaumatin à l'Institut d'Arsonval, 20 septembre 1954",
+              "caption": "Certificat de scolarité du 20 septembre 1954 (Biochimie 1re année), signé Édouard Soulebeau."
+            },
+            {
+              "src": "images/institut-arsonval-certificat-1955.webp",
+              "alt": "Certificat de scolarité de Philippe Beaumatin à l'Institut d'Arsonval, 8 octobre 1955",
+              "caption": "Certificat du 8 octobre 1955 attestant le passage avec succès en Biochimie 2e année."
+            },
+            {
+              "src": "images/institut-arsonval-certificat-1956.webp",
+              "alt": "Certificat de scolarité de Philippe Beaumatin à l'Institut d'Arsonval, 18 juin 1956",
+              "caption": "Certificat de scolarité du 18 juin 1956 (Biochimie 2e année), avec le tampon de l'Institut."
             }
           ]
         },
@@ -1252,9 +1261,68 @@
         {
           "type": "paragraphs",
           "content": [
-            "À l'automne 1953, Philippe est admis à l'Institut d'Arsonval, centre d'apprentissage et de formation professionnelle supérieure de l'Académie de Paris, installé au 8, rue Rollin, dans le 5e arrondissement. Il y suivra trois années — préparation médicale, puis Bio 1 et Bio 2 — et y rencontrera Jacqueline. Le certificat de scolarité ci-dessous, signé de la main du directeur en septembre 1954, atteste de sa scolarité dans la section biochimie.",
-            "« Entre un homme de haute stature. (J'ai su après que c'était le directeur de l'Institut.) » Ce directeur n'est autre qu'Édouard Soulebeau, le fondateur de l'école, dont la signature figure au bas du certificat."
+            "À l'automne 1953, Philippe est admis à l'Institut d'Arsonval, centre d'apprentissage et de formation professionnelle supérieure de l'Académie de Paris, installé au 8, rue Rollin, dans le 5e arrondissement. Il y suivra trois années — préparation médicale, puis Bio 1 et Bio 2 — et y rencontrera Jacqueline. Les certificats de scolarité ci-dessus, signés de la main du directeur Édouard Soulebeau entre 1954 et 1956, jalonnent son parcours dans la section biochimie.",
+            "« Entre un homme de haute stature. (J'ai su après que c'était le directeur de l'Institut.) » Ce directeur n'est autre qu'Édouard Soulebeau, le fondateur de l'école, dont la signature figure au bas de chaque certificat."
           ]
+        },
+        {
+          "type": "subsection-title",
+          "title": "La promotion Biochimie 2e année et ses dédicaces"
+        },
+        {
+          "type": "image-grid",
+          "columns": 1,
+          "centered": true,
+          "className": "max-w-2xl",
+          "images": [
+            {
+              "src": "images/institut-arsonval-photo-classe-bio2.webp",
+              "alt": "Photo de la promotion Biochimie 2e année à l'Institut d'Arsonval",
+              "caption": "La promotion de Biochimie 2e année (1955-1956). Au centre, Édouard Soulebeau et M. Delaval ; en haut à droite, Philippe ; au 1er rang à droite, Éliane et Jacqueline."
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "columns": 2,
+          "images": [
+            {
+              "src": "images/institut-arsonval-verso-philippe.webp",
+              "alt": "Verso de la photo de classe de Philippe avec les dédicaces de Jacqueline, Josette, Monique et René",
+              "caption": "Dos de l'exemplaire de Philippe : mots de Jacqueline (« En souvenir du muguet du 1er mai et de trois années »), Josette (« de la benjamine au benjamin de notre promotion »), Monique et René."
+            },
+            {
+              "src": "images/institut-arsonval-verso-jacqueline.webp",
+              "alt": "Verso de la photo de classe de Jacqueline avec la dédicace de Philippe et la liste des élèves",
+              "caption": "Dos de l'exemplaire de Jacqueline : liste complète des élèves par rang et dédicace de Philippe (« En souvenir des promenades effectuées ensemble, des repas pris à Concordia… et notre petit banc public, où es-tu jolie mésange ? »)."
+            }
+          ]
+        },
+        {
+          "type": "subsection-title",
+          "title": "Le diplôme d'Ancien Élève Breveté (27 octobre 1956)"
+        },
+        {
+          "type": "image-grid",
+          "columns": 1,
+          "centered": true,
+          "className": "max-w-xl",
+          "images": [
+            {
+              "src": "images/institut-arsonval-diplome-1956.webp",
+              "alt": "Certificat d'Ancien Élève Breveté de l'Institut d'Arsonval délivré à Philippe Beaumatin le 27 octobre 1956",
+              "caption": "Certificat d'Ancien Élève Breveté n° 000867 (spécialité Biochimie - bactériologie), obtenu avec la moyenne générale de 13,07/20, délivré le 27 octobre 1956."
+            }
+          ]
+        },
+        {
+          "type": "paragraphs",
+          "content": [
+            "« Il n'y avait pas de petites économies ? Trois années d'études et un diplôme hors normes !",
+            "Cela manque un peu de fioritures mais l'établissement était pauvre, pécuniairement parlant, et vétuste quant aux bâtiments, très vétustes.",
+            "1953 → 1956. La terriblissime guerre mondiale avait laissé des traces budgétaires. »"
+          ],
+          "author": "— Note manuscrite de Philippe Beaumatin"
         },
         {
           "type": "explanation-box",
