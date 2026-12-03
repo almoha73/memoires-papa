@@ -1698,6 +1698,23 @@
               "caption": "« Collongues, tel que je l'ai connu. » — De gauche à droite : Robert Collongues (2e), Jeanine Théry (4e) et Monique Perez y Jorbas (5e)."
             }
           ]
+        },
+        {
+          "type": "explanation-box",
+          "title": "Les scientifiques rencontrés au C.E.C.M.",
+          "content": [
+            "<strong>Robert Collongues (1924-1998) :</strong> après une thèse soutenue en 1954 sous la direction de Georges Chaudron, il fonde au C.E.C.M. le premier grand groupe français de recherche sur les oxydes réfractaires à très hautes températures, donnant naissance à l'école française de chimie du solide. Ses travaux sont financés par le C.E.A., le C.N.R.S. et l'industrie (aérospatiale, nucléaire). <em>(Source : Pierre Teissier, « Le laboratoire de Robert Collongues (1950-2000) », L'Actualité chimique, n° 294, février 2006.)</em><br><br>",
+            "<strong>Monique Perez y Jorba (1933?-2016) :</strong> l'une des toutes premières collaboratrices de Robert Collongues avec Jeanine Théry, devenue docteur en sciences (1962), docteur en sciences physiques (1969) et directrice de recherches au C.N.R.S.<br><br>",
+            "<strong>Louis Leprince-Ringuet (1901-2000) :</strong> père du collègue de Philippe au laboratoire, polytechnicien, professeur à l'École polytechnique et au Collège de France, pionnier de la physique nucléaire, commissaire à l'Énergie atomique et membre de l'Académie française (élu en 1966)."
+          ]
+        },
+        {
+          "type": "explanation-box",
+          "title": "Chalumeau à plasma et méthode de la zone fondue",
+          "content": [
+            "<strong>Le chalumeau à plasma :</strong> permet d'atteindre plusieurs milliers de degrés pour fondre et tester les oxydes réfractaires (comme ceux de terres rares préparés par Philippe) destinés à résister aux températures extrêmes de l'aérospatiale et du nucléaire.<br><br>",
+            "<strong>La méthode de la zone fondue :</strong> inventée dans les années 1950 par W. G. Pfann, elle consiste à faire fondre une étroite zone d'un barreau métallique ou d'un oxyde par chauffage à induction, puis à déplacer lentement cette zone fondue d'un bout à l'autre. Les impuretés migrent avec la phase liquide vers l'extrémité, permettant d'obtenir des cristaux d'une pureté exceptionnelle (jusqu'à 99,999 %)."
+          ]
         }
       ]
     },
