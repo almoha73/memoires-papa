@@ -24,10 +24,10 @@ export default function SearchBar({
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
-  // Rank title/date matches first in the dropdown suggestions
+  // Show all chapters when empty & focused; rank title/date matches first when typing
   const rankedSuggestions = useMemo(() => {
     const q = normalizeText(query || '').trim();
-    if (!q) return [];
+    if (!q) return results;
     return [...results].sort((a, b) => {
       const aInTitle = normalizeText(`${a.event.title} ${a.event.date}`).includes(q) ? 0 : 1;
       const bInTitle = normalizeText(`${b.event.title} ${b.event.date}`).includes(q) ? 0 : 1;
@@ -88,7 +88,7 @@ export default function SearchBar({
         </p>
       )}
 
-      {hasQuery && dropdownOpen && (
+      {dropdownOpen && (
         <div
           role="listbox"
           aria-label="Propositions de recherche"
