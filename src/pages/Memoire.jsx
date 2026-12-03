@@ -1,6 +1,7 @@
 import { useState, useEffect, useMemo, useCallback } from 'react';
 import { useLocation } from 'react-router-dom';
 import EventCard from '@/components/EventCard';
+import SearchBar from '@/components/SearchBar';
 import { useTimelineData } from '@/hooks/useTimeline';
 import { filterEvents } from '@/utils/eventSearch';
 
@@ -149,42 +150,20 @@ export default function Memoire() {
       {activeClasseur === 1 ? (
         <>
           {/* Search bar */}
-          <div className="max-w-xl mx-auto mb-8">
-            <div className="relative">
-              <input
-                type="search"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Rechercher dans les mémoires (nom, lieu, date, mot-clé)..."
-                aria-label="Rechercher dans les mémoires"
-                className="w-full paper-card rounded-sm pl-10 pr-10 py-3 text-color-1 placeholder:text-color-2/60 focus:outline-none focus:ring-2 focus:ring-color-3/70"
-              />
-              <svg
-                className="w-5 h-5 text-color-2/70 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z" />
-              </svg>
-              {searchQuery && (
-                <button
-                  type="button"
-                  onClick={() => setSearchQuery('')}
-                  aria-label="Effacer la recherche"
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-color-2 hover:text-color-1 text-xl leading-none px-1"
-                >
-                  &times;
-                </button>
-              )}
-            </div>
-            {searchQuery.trim() && (
-              <p className="text-center font-typewriter text-xs text-color-2/80 mt-2">
-                {filteredEvents.length} {filteredEvents.length > 1 ? 'chapitres trouvés' : 'chapitre trouvé'}
-              </p>
-            )}
-          </div>
+          <SearchBar
+            query={searchQuery}
+            onChange={setSearchQuery}
+            results={filteredEvents}
+            onSelectResult={({ event, index }) => {
+              const id = event.id || `event-${index}`;
+              setMobileTocOpen(false);
+              scrollToEvent(id);
+            }}
+            placeholder="Rechercher dans les mémoires (nom, lieu, date, mot-clé)..."
+            ariaLabel="Rechercher dans les mémoires"
+            itemLabelSingular="chapitre trouvé"
+            itemLabelPlural="chapitres trouvés"
+          />
 
           {/* Mobile Collapsible Table of Contents */}
           {filteredEvents.length > 0 && (
