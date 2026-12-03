@@ -1437,6 +1437,75 @@
       ]
     },
     {
+      "date": "SEPTEMBRE 1956 - PÂQUES 1958",
+      "title": "Premier emploi : les Laboratoires Dubois",
+      "quote": "Je m'amusais à prendre dans mes mains ce que j'imaginais le plus précieux et j'en étais propriétaire l'espace d'un instant.",
+      "sections": [
+        {
+          "type": "paragraphs",
+          "content": [
+            "1er emploi, de septembre 1956 à Pâques 1958.",
+            "Travail éminemment intéressant pour moi mais très difficile. Ambiance relationnelle mauvaise, peut-être entretenue par le chef de labo, un autre Paul dont j'ai oublié le patronyme, et ambiance sanitaire plus que déplorable. Maman m'avait fait cadeau d'une petite médaille en Fix ? Une « bondieuserie » mise sur ma poitrine, sous ma chemise le matin et… noircie le soir !!!",
+            "Nous faisions toutes analyses de minerais, composition et qualité, métaux précieux aussi. Confinés dans un espace restreint, mal éclairés avec une ventilation bruyante. Nous étions cinq. Chacun était responsable de son dosage, soit sur un même minerai, soit sur des minerais différents.",
+            "<strong>Anecdote :</strong> un matin, j'en étais à une utilisation de sels ammoniaqués, facilement décomposables, une collègue était en « phase chlorhydrique ». Pas de problème jusqu'au moment où le patron a ouvert la porte du labo pour nous saluer… Les vapeurs se sont mélangées et nous étions dans un brouillard à couper au couteau. On ne se voyait plus !!!",
+            "Nous utilisions beaucoup de matériels précieux dont on m'avait donné la responsabilité. Chaque soir, je devais faire le tour du labo et obtenir de mes collègues les ustensiles qu'ils avaient utilisés dans la journée et qui devaient obligatoirement être libérés et mis au coffre-fort. Matériels en argent, en or et en platine qui étaient utilisés, notamment pour le dosage du cuivre par électrolyse et de la silice.",
+            "Le directeur du labo était Essayeur de la Banque de France. Le coffre-fort dans lequel je mettais ma « boîte à outils » était énorme (2 ou 3 m³). Il y avait plein de choses qui étaient pour moi inimaginables : des lingots de toute nature (platine, or et argent), du matériel de table en argent à expertiser, même des… dentiers !!! Je m'amusais à prendre dans mes mains ce que j'imaginais le plus précieux et j'en étais propriétaire l'espace d'un instant. Le coffre-fort devait être manipulé avec d'extrêmes précautions car une manipulation douteuse des portes déclenchait une alarme qui pouvait être transmise au commissariat le plus proche."
+          ],
+          "author": "— Souvenirs manuscrits de Philippe Beaumatin"
+        }
+      ]
+    },
+    {
+      "date": "1961 - 1965",
+      "title": "Le Conservatoire National des Arts et Métiers (CNAM)",
+      "sections": [
+        {
+          "type": "paragraphs",
+          "content": [
+            "De 1961 à 1965, Philippe suit les cours du soir et travaux pratiques au Conservatoire National des Arts et Métiers (292, rue Saint-Martin à Paris), notamment en chimie agricole et biologique ainsi qu'à la chaire de chimie générale du professeur Henri Wahl."
+          ]
+        },
+        {
+          "type": "image-grid",
+          "columns": 1,
+          "centered": true,
+          "className": "max-w-2xl",
+          "images": [
+            {
+              "src": "images/cnam-certificat-1964.webp",
+              "alt": "Certificat de Travaux Pratiques de Chimie agricole et Biologique du CNAM, 14 décembre 1964",
+              "caption": "Certificat de Travaux Pratiques de Chimie agricole et Biologique décerné à Philippe Beaumatin le 14 décembre 1964 (examens annuels 1961-62, 1962-63 et 1963-64)."
+            }
+          ]
+        },
+        {
+          "type": "subsection-title",
+          "title": "Cartes d'auditeur (1963 - 1965)"
+        },
+        {
+          "type": "image-grid",
+          "columns": 3,
+          "images": [
+            {
+              "src": "images/cnam-carte-chimie-generale-1964-1965.webp",
+              "alt": "Carte d'auditeur du CNAM, Chaire de Chimie Générale, 1964-1965",
+              "caption": "Carte d'auditeur — Chaire de Chimie Générale (M. Henri Wahl, professeur), validité 1964-1965, poinçonnée au fil des cours."
+            },
+            {
+              "src": "images/cnam-carte-auditeur-1963-1964.webp",
+              "alt": "Verso de carte d'auditeur du CNAM avec portrait de Philippe Beaumatin, 1963-1964",
+              "caption": "Carte d'auditeur avec portrait de Philippe et tampon « Validité 63-64 »."
+            },
+            {
+              "src": "images/cnam-carte-auditeur-tampon.webp",
+              "alt": "Carte d'auditeur du CNAM estampillée 292 rue Saint-Martin, Paris",
+              "caption": "Carte d'auditeur estampillée du Conservatoire National des Arts et Métiers (292, rue Saint-Martin, Paris)."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "17 DÉCEMBRE 2020",
       "title": "Hommage au Docteur Christian Chenay",
       "sections": [
