@@ -1,0 +1,25 @@
+{
+  "name": "L'histoire d'une vie - Mémoires",
+  "short_name": "Mémoires",
+  "description": "L'histoire d'une vie — Mémoires de Philippe Beaumatin",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4ead7",
+  "theme_color": "#f4ead7",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
